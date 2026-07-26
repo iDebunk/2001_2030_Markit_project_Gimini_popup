@@ -1,0 +1,4 @@
+pandas
+openpyxl # For .xlsx files
+xlrd # For .xls files (older format)
+# bs4 (BeautifulSoup4) and lxml if you need to parse HTML and then build it

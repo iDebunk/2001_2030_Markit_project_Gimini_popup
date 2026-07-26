@@ -1,0 +1,21 @@
+{
+  "name": "nodejs-backend",
+  "version": "1.0.0",
+  "description": "\"Backend service for the MARKIT Chrome Extension, orchestrating bookmark data synchronization, Excel import/export processing via Python, and cloud integration.\"",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "multer": "^2.0.1"
+  }
+}
